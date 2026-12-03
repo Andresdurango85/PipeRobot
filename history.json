@@ -2377,5 +2377,52 @@
     },
     "cpu_flags_sha256": "72d00e145a7844d997c647aedcead1565f2e0171ffad1fefae661c94c1cbddb7",
     "runner_image": "ubuntu26 20261122.9.1"
+  },
+  {
+    "schema": 2,
+    "commit": "5fc7cc3019e09e681c583a5496dd0a05047a05a2",
+    "commit_date": "2026-11-10T18:59:53Z",
+    "evaluated_at": "2026-12-03T02:23:15Z",
+    "run_url": "https://github.com/Andresdurango85/PipeRobot/actions/runs/47019205463",
+    "run_id": 47019205463,
+    "run_attempt": 1,
+    "policy": "vqbet-pusht",
+    "evaluator": "lerobot-eval",
+    "successes": 293,
+    "trials": 500,
+    "confidence": 0.95,
+    "interval": [
+      0.5423312223504144,
+      0.6283573910901985
+    ],
+    "baseline": {
+      "successes": 265,
+      "trials": 500
+    },
+    "difference_interval": [
+      -0.005533353148032431,
+      0.11693777859197638
+    ],
+    "tolerance": 0.1,
+    "verdict": "pass",
+    "seeds": "268000-268499",
+    "platform": "Intel(R) Xeon(R) 6975P-C, 4 CPUs",
+    "series": "nightly",
+    "paired": {
+      "reference_commit": "34eabdd837a6d70e3825c31f596d4ab6b8e76249",
+      "both": 293,
+      "reference_only": 0,
+      "candidate_only": 0,
+      "neither": 207,
+      "p_value": 1.0,
+      "alpha": 0.025,
+      "difference_interval": [
+        -0.0013113865593869527,
+        0.0013113865593869527
+      ],
+      "verdict": "pass"
+    },
+    "cpu_flags_sha256": "72d00e145a7844d997c647aedcead1565f2e0171ffad1fefae661c94c1cbddb7",
+    "runner_image": "ubuntu26 20261122.9.1"
   }
 ]
