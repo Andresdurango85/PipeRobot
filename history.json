@@ -2941,5 +2941,52 @@
     },
     "cpu_flags_sha256": "9c39b836959294af15642451b3307a084bdf18b26aa8e3b4b2d37a09aff1a4b7",
     "runner_image": "ubuntu26 20261129.15.1"
+  },
+  {
+    "schema": 2,
+    "commit": "5fc7cc3019e09e681c583a5496dd0a05047a05a2",
+    "commit_date": "2026-11-10T18:59:53Z",
+    "evaluated_at": "2026-12-15T23:12:01Z",
+    "run_url": "https://github.com/Andresdurango85/PipeRobot/actions/runs/49671185657",
+    "run_id": 49671185657,
+    "run_attempt": 1,
+    "policy": "vqbet-pusht",
+    "evaluator": "lerobot-eval",
+    "successes": 273,
+    "trials": 500,
+    "confidence": 0.95,
+    "interval": [
+      0.502174287351395,
+      0.5891242733261424
+    ],
+    "baseline": {
+      "successes": 265,
+      "trials": 500
+    },
+    "difference_interval": [
+      -0.045644825390211134,
+      0.0774733050166049
+    ],
+    "tolerance": 0.1,
+    "verdict": "pass",
+    "seeds": "274000-274499",
+    "platform": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz, 4 CPUs",
+    "series": "nightly",
+    "paired": {
+      "reference_commit": "34eabdd837a6d70e3825c31f596d4ab6b8e76249",
+      "both": 273,
+      "reference_only": 0,
+      "candidate_only": 0,
+      "neither": 227,
+      "p_value": 1.0,
+      "alpha": 0.025,
+      "difference_interval": [
+        -0.0007014393224628566,
+        0.0007014393224628566
+      ],
+      "verdict": "pass"
+    },
+    "cpu_flags_sha256": "cfa72cab683fd623a3df983c6c3ccca18a39bab6f8976756582fe94f20a9d529",
+    "runner_image": "ubuntu26 20261129.15.1"
   }
 ]
