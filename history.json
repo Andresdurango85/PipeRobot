@@ -2988,5 +2988,52 @@
     },
     "cpu_flags_sha256": "cfa72cab683fd623a3df983c6c3ccca18a39bab6f8976756582fe94f20a9d529",
     "runner_image": "ubuntu26 20261129.15.1"
+  },
+  {
+    "schema": 2,
+    "commit": "5fc7cc3019e09e681c583a5496dd0a05047a05a2",
+    "commit_date": "2026-11-10T18:59:53Z",
+    "evaluated_at": "2026-12-16T14:27:05Z",
+    "run_url": "https://github.com/Andresdurango85/PipeRobot/actions/runs/49819584812",
+    "run_id": 49819584812,
+    "run_attempt": 1,
+    "policy": "vqbet-pusht",
+    "evaluator": "lerobot-eval",
+    "successes": 285,
+    "trials": 500,
+    "confidence": 0.95,
+    "interval": [
+      0.5262342399257419,
+      0.6126983524096407
+    ],
+    "baseline": {
+      "successes": 265,
+      "trials": 500
+    },
+    "difference_interval": [
+      -0.021602217193125856,
+      0.101175269335366
+    ],
+    "tolerance": 0.1,
+    "verdict": "pass",
+    "seeds": "274500-274999",
+    "platform": "AMD EPYC 9V74 80-Core Processor, 4 CPUs",
+    "series": "nightly",
+    "paired": {
+      "reference_commit": "34eabdd837a6d70e3825c31f596d4ab6b8e76249",
+      "both": 285,
+      "reference_only": 0,
+      "candidate_only": 0,
+      "neither": 215,
+      "p_value": 1.0,
+      "alpha": 0.025,
+      "difference_interval": [
+        -0.0010674076646171938,
+        0.0010674076646171938
+      ],
+      "verdict": "pass"
+    },
+    "cpu_flags_sha256": "60bd61029e751f0b67f3d6ba9584f0f2d193787483d8f97400652f76aff0d61c",
+    "runner_image": "ubuntu26 20261129.15.1"
   }
 ]
