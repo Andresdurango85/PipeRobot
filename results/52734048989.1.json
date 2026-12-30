@@ -1,0 +1,2232 @@
+{
+  "policy": "vqbet-pusht",
+  "evaluator": "lerobot-eval",
+  "episodes": [
+    {
+      "seed": 281500,
+      "success": true
+    },
+    {
+      "seed": 281501,
+      "success": true
+    },
+    {
+      "seed": 281502,
+      "success": true
+    },
+    {
+      "seed": 281503,
+      "success": false,
+      "failure": "not solved (max reward 0.14)"
+    },
+    {
+      "seed": 281504,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281505,
+      "success": true
+    },
+    {
+      "seed": 281506,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281507,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281508,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281509,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281510,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281511,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281512,
+      "success": true
+    },
+    {
+      "seed": 281513,
+      "success": true
+    },
+    {
+      "seed": 281514,
+      "success": true
+    },
+    {
+      "seed": 281515,
+      "success": false,
+      "failure": "not solved (max reward 0.37)"
+    },
+    {
+      "seed": 281516,
+      "success": false,
+      "failure": "not solved (max reward 0.69)"
+    },
+    {
+      "seed": 281517,
+      "success": true
+    },
+    {
+      "seed": 281518,
+      "success": true
+    },
+    {
+      "seed": 281519,
+      "success": true
+    },
+    {
+      "seed": 281520,
+      "success": true
+    },
+    {
+      "seed": 281521,
+      "success": false,
+      "failure": "not solved (max reward 0.15)"
+    },
+    {
+      "seed": 281522,
+      "success": true
+    },
+    {
+      "seed": 281523,
+      "success": false,
+      "failure": "not solved (max reward 0.35)"
+    },
+    {
+      "seed": 281524,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281525,
+      "success": true
+    },
+    {
+      "seed": 281526,
+      "success": false,
+      "failure": "not solved (max reward 0.69)"
+    },
+    {
+      "seed": 281527,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281528,
+      "success": false,
+      "failure": "not solved (max reward 0.48)"
+    },
+    {
+      "seed": 281529,
+      "success": true
+    },
+    {
+      "seed": 281530,
+      "success": true
+    },
+    {
+      "seed": 281531,
+      "success": false,
+      "failure": "not solved (max reward 0.56)"
+    },
+    {
+      "seed": 281532,
+      "success": true
+    },
+    {
+      "seed": 281533,
+      "success": true
+    },
+    {
+      "seed": 281534,
+      "success": false,
+      "failure": "not solved (max reward 0.32)"
+    },
+    {
+      "seed": 281535,
+      "success": true
+    },
+    {
+      "seed": 281536,
+      "success": true
+    },
+    {
+      "seed": 281537,
+      "success": true
+    },
+    {
+      "seed": 281538,
+      "success": true
+    },
+    {
+      "seed": 281539,
+      "success": false,
+      "failure": "not solved (max reward 0.07)"
+    },
+    {
+      "seed": 281540,
+      "success": false,
+      "failure": "not solved (max reward 0.02)"
+    },
+    {
+      "seed": 281541,
+      "success": false,
+      "failure": "not solved (max reward 0.95)"
+    },
+    {
+      "seed": 281542,
+      "success": false,
+      "failure": "not solved (max reward 0.70)"
+    },
+    {
+      "seed": 281543,
+      "success": true
+    },
+    {
+      "seed": 281544,
+      "success": true
+    },
+    {
+      "seed": 281545,
+      "success": false,
+      "failure": "not solved (max reward 0.58)"
+    },
+    {
+      "seed": 281546,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281547,
+      "success": true
+    },
+    {
+      "seed": 281548,
+      "success": true
+    },
+    {
+      "seed": 281549,
+      "success": true
+    },
+    {
+      "seed": 281550,
+      "success": false,
+      "failure": "not solved (max reward 0.09)"
+    },
+    {
+      "seed": 281551,
+      "success": false,
+      "failure": "not solved (max reward 0.43)"
+    },
+    {
+      "seed": 281552,
+      "success": false,
+      "failure": "not solved (max reward 0.46)"
+    },
+    {
+      "seed": 281553,
+      "success": true
+    },
+    {
+      "seed": 281554,
+      "success": true
+    },
+    {
+      "seed": 281555,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281556,
+      "success": false,
+      "failure": "not solved (max reward 0.34)"
+    },
+    {
+      "seed": 281557,
+      "success": true
+    },
+    {
+      "seed": 281558,
+      "success": true
+    },
+    {
+      "seed": 281559,
+      "success": false,
+      "failure": "not solved (max reward 0.42)"
+    },
+    {
+      "seed": 281560,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281561,
+      "success": true
+    },
+    {
+      "seed": 281562,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281563,
+      "success": true
+    },
+    {
+      "seed": 281564,
+      "success": false,
+      "failure": "not solved (max reward 0.72)"
+    },
+    {
+      "seed": 281565,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281566,
+      "success": true
+    },
+    {
+      "seed": 281567,
+      "success": true
+    },
+    {
+      "seed": 281568,
+      "success": true
+    },
+    {
+      "seed": 281569,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281570,
+      "success": true
+    },
+    {
+      "seed": 281571,
+      "success": false,
+      "failure": "not solved (max reward 0.96)"
+    },
+    {
+      "seed": 281572,
+      "success": true
+    },
+    {
+      "seed": 281573,
+      "success": true
+    },
+    {
+      "seed": 281574,
+      "success": true
+    },
+    {
+      "seed": 281575,
+      "success": false,
+      "failure": "not solved (max reward 0.08)"
+    },
+    {
+      "seed": 281576,
+      "success": true
+    },
+    {
+      "seed": 281577,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281578,
+      "success": true
+    },
+    {
+      "seed": 281579,
+      "success": true
+    },
+    {
+      "seed": 281580,
+      "success": true
+    },
+    {
+      "seed": 281581,
+      "success": false,
+      "failure": "not solved (max reward 0.15)"
+    },
+    {
+      "seed": 281582,
+      "success": true
+    },
+    {
+      "seed": 281583,
+      "success": false,
+      "failure": "not solved (max reward 0.22)"
+    },
+    {
+      "seed": 281584,
+      "success": true
+    },
+    {
+      "seed": 281585,
+      "success": true
+    },
+    {
+      "seed": 281586,
+      "success": true
+    },
+    {
+      "seed": 281587,
+      "success": false,
+      "failure": "not solved (max reward 0.94)"
+    },
+    {
+      "seed": 281588,
+      "success": true
+    },
+    {
+      "seed": 281589,
+      "success": false,
+      "failure": "not solved (max reward 0.04)"
+    },
+    {
+      "seed": 281590,
+      "success": true
+    },
+    {
+      "seed": 281591,
+      "success": true
+    },
+    {
+      "seed": 281592,
+      "success": true
+    },
+    {
+      "seed": 281593,
+      "success": false,
+      "failure": "not solved (max reward 0.67)"
+    },
+    {
+      "seed": 281594,
+      "success": false,
+      "failure": "not solved (max reward 0.46)"
+    },
+    {
+      "seed": 281595,
+      "success": true
+    },
+    {
+      "seed": 281596,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281597,
+      "success": true
+    },
+    {
+      "seed": 281598,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281599,
+      "success": true
+    },
+    {
+      "seed": 281600,
+      "success": true
+    },
+    {
+      "seed": 281601,
+      "success": false,
+      "failure": "not solved (max reward 0.33)"
+    },
+    {
+      "seed": 281602,
+      "success": true
+    },
+    {
+      "seed": 281603,
+      "success": true
+    },
+    {
+      "seed": 281604,
+      "success": true
+    },
+    {
+      "seed": 281605,
+      "success": true
+    },
+    {
+      "seed": 281606,
+      "success": true
+    },
+    {
+      "seed": 281607,
+      "success": false,
+      "failure": "not solved (max reward 0.45)"
+    },
+    {
+      "seed": 281608,
+      "success": true
+    },
+    {
+      "seed": 281609,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281610,
+      "success": true
+    },
+    {
+      "seed": 281611,
+      "success": true
+    },
+    {
+      "seed": 281612,
+      "success": false,
+      "failure": "not solved (max reward 0.53)"
+    },
+    {
+      "seed": 281613,
+      "success": true
+    },
+    {
+      "seed": 281614,
+      "success": false,
+      "failure": "not solved (max reward 0.38)"
+    },
+    {
+      "seed": 281615,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281616,
+      "success": true
+    },
+    {
+      "seed": 281617,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281618,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281619,
+      "success": false,
+      "failure": "not solved (max reward 0.46)"
+    },
+    {
+      "seed": 281620,
+      "success": false,
+      "failure": "not solved (max reward 0.18)"
+    },
+    {
+      "seed": 281621,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281622,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281623,
+      "success": true
+    },
+    {
+      "seed": 281624,
+      "success": true
+    },
+    {
+      "seed": 281625,
+      "success": true
+    },
+    {
+      "seed": 281626,
+      "success": true
+    },
+    {
+      "seed": 281627,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281628,
+      "success": false,
+      "failure": "not solved (max reward 0.06)"
+    },
+    {
+      "seed": 281629,
+      "success": true
+    },
+    {
+      "seed": 281630,
+      "success": false,
+      "failure": "not solved (max reward 0.27)"
+    },
+    {
+      "seed": 281631,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281632,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281633,
+      "success": true
+    },
+    {
+      "seed": 281634,
+      "success": true
+    },
+    {
+      "seed": 281635,
+      "success": true
+    },
+    {
+      "seed": 281636,
+      "success": true
+    },
+    {
+      "seed": 281637,
+      "success": true
+    },
+    {
+      "seed": 281638,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281639,
+      "success": true
+    },
+    {
+      "seed": 281640,
+      "success": true
+    },
+    {
+      "seed": 281641,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281642,
+      "success": false,
+      "failure": "not solved (max reward 0.48)"
+    },
+    {
+      "seed": 281643,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281644,
+      "success": true
+    },
+    {
+      "seed": 281645,
+      "success": false,
+      "failure": "not solved (max reward 0.29)"
+    },
+    {
+      "seed": 281646,
+      "success": true
+    },
+    {
+      "seed": 281647,
+      "success": true
+    },
+    {
+      "seed": 281648,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281649,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281650,
+      "success": false,
+      "failure": "not solved (max reward 0.59)"
+    },
+    {
+      "seed": 281651,
+      "success": false,
+      "failure": "not solved (max reward 0.56)"
+    },
+    {
+      "seed": 281652,
+      "success": true
+    },
+    {
+      "seed": 281653,
+      "success": true
+    },
+    {
+      "seed": 281654,
+      "success": false,
+      "failure": "not solved (max reward 0.54)"
+    },
+    {
+      "seed": 281655,
+      "success": true
+    },
+    {
+      "seed": 281656,
+      "success": true
+    },
+    {
+      "seed": 281657,
+      "success": true
+    },
+    {
+      "seed": 281658,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281659,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281660,
+      "success": true
+    },
+    {
+      "seed": 281661,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281662,
+      "success": true
+    },
+    {
+      "seed": 281663,
+      "success": true
+    },
+    {
+      "seed": 281664,
+      "success": true
+    },
+    {
+      "seed": 281665,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281666,
+      "success": true
+    },
+    {
+      "seed": 281667,
+      "success": false,
+      "failure": "not solved (max reward 0.09)"
+    },
+    {
+      "seed": 281668,
+      "success": false,
+      "failure": "not solved (max reward 0.56)"
+    },
+    {
+      "seed": 281669,
+      "success": true
+    },
+    {
+      "seed": 281670,
+      "success": false,
+      "failure": "not solved (max reward 0.62)"
+    },
+    {
+      "seed": 281671,
+      "success": true
+    },
+    {
+      "seed": 281672,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281673,
+      "success": false,
+      "failure": "not solved (max reward 0.24)"
+    },
+    {
+      "seed": 281674,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281675,
+      "success": false,
+      "failure": "not solved (max reward 0.45)"
+    },
+    {
+      "seed": 281676,
+      "success": false,
+      "failure": "not solved (max reward 0.33)"
+    },
+    {
+      "seed": 281677,
+      "success": false,
+      "failure": "not solved (max reward 0.32)"
+    },
+    {
+      "seed": 281678,
+      "success": true
+    },
+    {
+      "seed": 281679,
+      "success": true
+    },
+    {
+      "seed": 281680,
+      "success": false,
+      "failure": "not solved (max reward 0.50)"
+    },
+    {
+      "seed": 281681,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281682,
+      "success": true
+    },
+    {
+      "seed": 281683,
+      "success": true
+    },
+    {
+      "seed": 281684,
+      "success": false,
+      "failure": "not solved (max reward 0.69)"
+    },
+    {
+      "seed": 281685,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281686,
+      "success": false,
+      "failure": "not solved (max reward 0.23)"
+    },
+    {
+      "seed": 281687,
+      "success": true
+    },
+    {
+      "seed": 281688,
+      "success": true
+    },
+    {
+      "seed": 281689,
+      "success": false,
+      "failure": "not solved (max reward 0.54)"
+    },
+    {
+      "seed": 281690,
+      "success": true
+    },
+    {
+      "seed": 281691,
+      "success": true
+    },
+    {
+      "seed": 281692,
+      "success": true
+    },
+    {
+      "seed": 281693,
+      "success": true
+    },
+    {
+      "seed": 281694,
+      "success": false,
+      "failure": "not solved (max reward 0.25)"
+    },
+    {
+      "seed": 281695,
+      "success": true
+    },
+    {
+      "seed": 281696,
+      "success": true
+    },
+    {
+      "seed": 281697,
+      "success": true
+    },
+    {
+      "seed": 281698,
+      "success": true
+    },
+    {
+      "seed": 281699,
+      "success": false,
+      "failure": "not solved (max reward 0.95)"
+    },
+    {
+      "seed": 281700,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281701,
+      "success": false,
+      "failure": "not solved (max reward 0.52)"
+    },
+    {
+      "seed": 281702,
+      "success": false,
+      "failure": "not solved (max reward 0.96)"
+    },
+    {
+      "seed": 281703,
+      "success": false,
+      "failure": "not solved (max reward 0.34)"
+    },
+    {
+      "seed": 281704,
+      "success": false,
+      "failure": "not solved (max reward 0.57)"
+    },
+    {
+      "seed": 281705,
+      "success": false,
+      "failure": "not solved (max reward 0.63)"
+    },
+    {
+      "seed": 281706,
+      "success": true
+    },
+    {
+      "seed": 281707,
+      "success": true
+    },
+    {
+      "seed": 281708,
+      "success": true
+    },
+    {
+      "seed": 281709,
+      "success": true
+    },
+    {
+      "seed": 281710,
+      "success": true
+    },
+    {
+      "seed": 281711,
+      "success": false,
+      "failure": "not solved (max reward 0.88)"
+    },
+    {
+      "seed": 281712,
+      "success": true
+    },
+    {
+      "seed": 281713,
+      "success": true
+    },
+    {
+      "seed": 281714,
+      "success": true
+    },
+    {
+      "seed": 281715,
+      "success": false,
+      "failure": "not solved (max reward 0.28)"
+    },
+    {
+      "seed": 281716,
+      "success": true
+    },
+    {
+      "seed": 281717,
+      "success": true
+    },
+    {
+      "seed": 281718,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281719,
+      "success": true
+    },
+    {
+      "seed": 281720,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281721,
+      "success": false,
+      "failure": "not solved (max reward 0.96)"
+    },
+    {
+      "seed": 281722,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281723,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281724,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281725,
+      "success": false,
+      "failure": "not solved (max reward 0.25)"
+    },
+    {
+      "seed": 281726,
+      "success": true
+    },
+    {
+      "seed": 281727,
+      "success": true
+    },
+    {
+      "seed": 281728,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281729,
+      "success": false,
+      "failure": "not solved (max reward 0.17)"
+    },
+    {
+      "seed": 281730,
+      "success": true
+    },
+    {
+      "seed": 281731,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281732,
+      "success": true
+    },
+    {
+      "seed": 281733,
+      "success": true
+    },
+    {
+      "seed": 281734,
+      "success": true
+    },
+    {
+      "seed": 281735,
+      "success": false,
+      "failure": "not solved (max reward 0.63)"
+    },
+    {
+      "seed": 281736,
+      "success": true
+    },
+    {
+      "seed": 281737,
+      "success": true
+    },
+    {
+      "seed": 281738,
+      "success": true
+    },
+    {
+      "seed": 281739,
+      "success": true
+    },
+    {
+      "seed": 281740,
+      "success": true
+    },
+    {
+      "seed": 281741,
+      "success": true
+    },
+    {
+      "seed": 281742,
+      "success": false,
+      "failure": "not solved (max reward 0.38)"
+    },
+    {
+      "seed": 281743,
+      "success": false,
+      "failure": "not solved (max reward 0.03)"
+    },
+    {
+      "seed": 281744,
+      "success": false,
+      "failure": "not solved (max reward 0.04)"
+    },
+    {
+      "seed": 281745,
+      "success": true
+    },
+    {
+      "seed": 281746,
+      "success": true
+    },
+    {
+      "seed": 281747,
+      "success": false,
+      "failure": "not solved (max reward 0.36)"
+    },
+    {
+      "seed": 281748,
+      "success": false,
+      "failure": "not solved (max reward 0.38)"
+    },
+    {
+      "seed": 281749,
+      "success": true
+    },
+    {
+      "seed": 281750,
+      "success": true
+    },
+    {
+      "seed": 281751,
+      "success": true
+    },
+    {
+      "seed": 281752,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281753,
+      "success": true
+    },
+    {
+      "seed": 281754,
+      "success": true
+    },
+    {
+      "seed": 281755,
+      "success": true
+    },
+    {
+      "seed": 281756,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281757,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281758,
+      "success": true
+    },
+    {
+      "seed": 281759,
+      "success": true
+    },
+    {
+      "seed": 281760,
+      "success": true
+    },
+    {
+      "seed": 281761,
+      "success": true
+    },
+    {
+      "seed": 281762,
+      "success": true
+    },
+    {
+      "seed": 281763,
+      "success": true
+    },
+    {
+      "seed": 281764,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281765,
+      "success": true
+    },
+    {
+      "seed": 281766,
+      "success": true
+    },
+    {
+      "seed": 281767,
+      "success": false,
+      "failure": "not solved (max reward 0.69)"
+    },
+    {
+      "seed": 281768,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281769,
+      "success": true
+    },
+    {
+      "seed": 281770,
+      "success": true
+    },
+    {
+      "seed": 281771,
+      "success": true
+    },
+    {
+      "seed": 281772,
+      "success": true
+    },
+    {
+      "seed": 281773,
+      "success": false,
+      "failure": "not solved (max reward 0.07)"
+    },
+    {
+      "seed": 281774,
+      "success": false,
+      "failure": "not solved (max reward 0.49)"
+    },
+    {
+      "seed": 281775,
+      "success": true
+    },
+    {
+      "seed": 281776,
+      "success": true
+    },
+    {
+      "seed": 281777,
+      "success": true
+    },
+    {
+      "seed": 281778,
+      "success": false,
+      "failure": "not solved (max reward 0.55)"
+    },
+    {
+      "seed": 281779,
+      "success": true
+    },
+    {
+      "seed": 281780,
+      "success": true
+    },
+    {
+      "seed": 281781,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281782,
+      "success": false,
+      "failure": "not solved (max reward 0.61)"
+    },
+    {
+      "seed": 281783,
+      "success": true
+    },
+    {
+      "seed": 281784,
+      "success": false,
+      "failure": "not solved (max reward 0.22)"
+    },
+    {
+      "seed": 281785,
+      "success": false,
+      "failure": "not solved (max reward 0.18)"
+    },
+    {
+      "seed": 281786,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281787,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281788,
+      "success": true
+    },
+    {
+      "seed": 281789,
+      "success": true
+    },
+    {
+      "seed": 281790,
+      "success": false,
+      "failure": "not solved (max reward 0.93)"
+    },
+    {
+      "seed": 281791,
+      "success": true
+    },
+    {
+      "seed": 281792,
+      "success": false,
+      "failure": "not solved (max reward 0.55)"
+    },
+    {
+      "seed": 281793,
+      "success": true
+    },
+    {
+      "seed": 281794,
+      "success": true
+    },
+    {
+      "seed": 281795,
+      "success": false,
+      "failure": "not solved (max reward 0.15)"
+    },
+    {
+      "seed": 281796,
+      "success": false,
+      "failure": "not solved (max reward 0.14)"
+    },
+    {
+      "seed": 281797,
+      "success": true
+    },
+    {
+      "seed": 281798,
+      "success": true
+    },
+    {
+      "seed": 281799,
+      "success": true
+    },
+    {
+      "seed": 281800,
+      "success": true
+    },
+    {
+      "seed": 281801,
+      "success": true
+    },
+    {
+      "seed": 281802,
+      "success": true
+    },
+    {
+      "seed": 281803,
+      "success": true
+    },
+    {
+      "seed": 281804,
+      "success": true
+    },
+    {
+      "seed": 281805,
+      "success": true
+    },
+    {
+      "seed": 281806,
+      "success": true
+    },
+    {
+      "seed": 281807,
+      "success": false,
+      "failure": "not solved (max reward 0.62)"
+    },
+    {
+      "seed": 281808,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281809,
+      "success": false,
+      "failure": "not solved (max reward 0.96)"
+    },
+    {
+      "seed": 281810,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281811,
+      "success": true
+    },
+    {
+      "seed": 281812,
+      "success": true
+    },
+    {
+      "seed": 281813,
+      "success": false,
+      "failure": "not solved (max reward 0.07)"
+    },
+    {
+      "seed": 281814,
+      "success": true
+    },
+    {
+      "seed": 281815,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281816,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281817,
+      "success": true
+    },
+    {
+      "seed": 281818,
+      "success": false,
+      "failure": "not solved (max reward 0.90)"
+    },
+    {
+      "seed": 281819,
+      "success": true
+    },
+    {
+      "seed": 281820,
+      "success": true
+    },
+    {
+      "seed": 281821,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281822,
+      "success": false,
+      "failure": "not solved (max reward 0.85)"
+    },
+    {
+      "seed": 281823,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281824,
+      "success": true
+    },
+    {
+      "seed": 281825,
+      "success": false,
+      "failure": "not solved (max reward 0.57)"
+    },
+    {
+      "seed": 281826,
+      "success": true
+    },
+    {
+      "seed": 281827,
+      "success": true
+    },
+    {
+      "seed": 281828,
+      "success": true
+    },
+    {
+      "seed": 281829,
+      "success": false,
+      "failure": "not solved (max reward 0.79)"
+    },
+    {
+      "seed": 281830,
+      "success": false,
+      "failure": "not solved (max reward 0.45)"
+    },
+    {
+      "seed": 281831,
+      "success": false,
+      "failure": "not solved (max reward 0.60)"
+    },
+    {
+      "seed": 281832,
+      "success": true
+    },
+    {
+      "seed": 281833,
+      "success": true
+    },
+    {
+      "seed": 281834,
+      "success": true
+    },
+    {
+      "seed": 281835,
+      "success": false,
+      "failure": "not solved (max reward 0.72)"
+    },
+    {
+      "seed": 281836,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281837,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281838,
+      "success": true
+    },
+    {
+      "seed": 281839,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281840,
+      "success": true
+    },
+    {
+      "seed": 281841,
+      "success": true
+    },
+    {
+      "seed": 281842,
+      "success": true
+    },
+    {
+      "seed": 281843,
+      "success": true
+    },
+    {
+      "seed": 281844,
+      "success": true
+    },
+    {
+      "seed": 281845,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281846,
+      "success": false,
+      "failure": "not solved (max reward 0.45)"
+    },
+    {
+      "seed": 281847,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281848,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281849,
+      "success": true
+    },
+    {
+      "seed": 281850,
+      "success": false,
+      "failure": "not solved (max reward 0.54)"
+    },
+    {
+      "seed": 281851,
+      "success": false,
+      "failure": "not solved (max reward 0.70)"
+    },
+    {
+      "seed": 281852,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281853,
+      "success": true
+    },
+    {
+      "seed": 281854,
+      "success": true
+    },
+    {
+      "seed": 281855,
+      "success": false,
+      "failure": "not solved (max reward 0.02)"
+    },
+    {
+      "seed": 281856,
+      "success": false,
+      "failure": "not solved (max reward 0.03)"
+    },
+    {
+      "seed": 281857,
+      "success": true
+    },
+    {
+      "seed": 281858,
+      "success": true
+    },
+    {
+      "seed": 281859,
+      "success": false,
+      "failure": "not solved (max reward 0.95)"
+    },
+    {
+      "seed": 281860,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281861,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281862,
+      "success": true
+    },
+    {
+      "seed": 281863,
+      "success": true
+    },
+    {
+      "seed": 281864,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281865,
+      "success": false,
+      "failure": "not solved (max reward 0.01)"
+    },
+    {
+      "seed": 281866,
+      "success": true
+    },
+    {
+      "seed": 281867,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281868,
+      "success": true
+    },
+    {
+      "seed": 281869,
+      "success": true
+    },
+    {
+      "seed": 281870,
+      "success": true
+    },
+    {
+      "seed": 281871,
+      "success": true
+    },
+    {
+      "seed": 281872,
+      "success": false,
+      "failure": "not solved (max reward 0.53)"
+    },
+    {
+      "seed": 281873,
+      "success": true
+    },
+    {
+      "seed": 281874,
+      "success": false,
+      "failure": "not solved (max reward 0.54)"
+    },
+    {
+      "seed": 281875,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281876,
+      "success": true
+    },
+    {
+      "seed": 281877,
+      "success": true
+    },
+    {
+      "seed": 281878,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281879,
+      "success": true
+    },
+    {
+      "seed": 281880,
+      "success": false,
+      "failure": "not solved (max reward 0.44)"
+    },
+    {
+      "seed": 281881,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281882,
+      "success": false,
+      "failure": "not solved (max reward 0.64)"
+    },
+    {
+      "seed": 281883,
+      "success": false,
+      "failure": "not solved (max reward 0.19)"
+    },
+    {
+      "seed": 281884,
+      "success": false,
+      "failure": "not solved (max reward 0.26)"
+    },
+    {
+      "seed": 281885,
+      "success": true
+    },
+    {
+      "seed": 281886,
+      "success": true
+    },
+    {
+      "seed": 281887,
+      "success": true
+    },
+    {
+      "seed": 281888,
+      "success": true
+    },
+    {
+      "seed": 281889,
+      "success": true
+    },
+    {
+      "seed": 281890,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281891,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281892,
+      "success": false,
+      "failure": "not solved (max reward 0.70)"
+    },
+    {
+      "seed": 281893,
+      "success": true
+    },
+    {
+      "seed": 281894,
+      "success": true
+    },
+    {
+      "seed": 281895,
+      "success": true
+    },
+    {
+      "seed": 281896,
+      "success": false,
+      "failure": "not solved (max reward 0.50)"
+    },
+    {
+      "seed": 281897,
+      "success": false,
+      "failure": "not solved (max reward 0.34)"
+    },
+    {
+      "seed": 281898,
+      "success": true
+    },
+    {
+      "seed": 281899,
+      "success": true
+    },
+    {
+      "seed": 281900,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281901,
+      "success": false,
+      "failure": "not solved (max reward 0.07)"
+    },
+    {
+      "seed": 281902,
+      "success": true
+    },
+    {
+      "seed": 281903,
+      "success": true
+    },
+    {
+      "seed": 281904,
+      "success": true
+    },
+    {
+      "seed": 281905,
+      "success": false,
+      "failure": "not solved (max reward 0.96)"
+    },
+    {
+      "seed": 281906,
+      "success": true
+    },
+    {
+      "seed": 281907,
+      "success": true
+    },
+    {
+      "seed": 281908,
+      "success": true
+    },
+    {
+      "seed": 281909,
+      "success": true
+    },
+    {
+      "seed": 281910,
+      "success": true
+    },
+    {
+      "seed": 281911,
+      "success": false,
+      "failure": "not solved (max reward 0.56)"
+    },
+    {
+      "seed": 281912,
+      "success": true
+    },
+    {
+      "seed": 281913,
+      "success": false,
+      "failure": "not solved (max reward 0.51)"
+    },
+    {
+      "seed": 281914,
+      "success": false,
+      "failure": "not solved (max reward 0.40)"
+    },
+    {
+      "seed": 281915,
+      "success": false,
+      "failure": "not solved (max reward 0.12)"
+    },
+    {
+      "seed": 281916,
+      "success": true
+    },
+    {
+      "seed": 281917,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281918,
+      "success": true
+    },
+    {
+      "seed": 281919,
+      "success": true
+    },
+    {
+      "seed": 281920,
+      "success": true
+    },
+    {
+      "seed": 281921,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281922,
+      "success": false,
+      "failure": "not solved (max reward 0.08)"
+    },
+    {
+      "seed": 281923,
+      "success": true
+    },
+    {
+      "seed": 281924,
+      "success": true
+    },
+    {
+      "seed": 281925,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281926,
+      "success": false,
+      "failure": "not solved (max reward 0.04)"
+    },
+    {
+      "seed": 281927,
+      "success": true
+    },
+    {
+      "seed": 281928,
+      "success": true
+    },
+    {
+      "seed": 281929,
+      "success": true
+    },
+    {
+      "seed": 281930,
+      "success": true
+    },
+    {
+      "seed": 281931,
+      "success": true
+    },
+    {
+      "seed": 281932,
+      "success": true
+    },
+    {
+      "seed": 281933,
+      "success": true
+    },
+    {
+      "seed": 281934,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281935,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281936,
+      "success": false,
+      "failure": "not solved (max reward 0.56)"
+    },
+    {
+      "seed": 281937,
+      "success": false,
+      "failure": "not solved (max reward 0.65)"
+    },
+    {
+      "seed": 281938,
+      "success": false,
+      "failure": "not solved (max reward 0.40)"
+    },
+    {
+      "seed": 281939,
+      "success": true
+    },
+    {
+      "seed": 281940,
+      "success": true
+    },
+    {
+      "seed": 281941,
+      "success": true
+    },
+    {
+      "seed": 281942,
+      "success": false,
+      "failure": "not solved (max reward 0.97)"
+    },
+    {
+      "seed": 281943,
+      "success": true
+    },
+    {
+      "seed": 281944,
+      "success": true
+    },
+    {
+      "seed": 281945,
+      "success": true
+    },
+    {
+      "seed": 281946,
+      "success": true
+    },
+    {
+      "seed": 281947,
+      "success": true
+    },
+    {
+      "seed": 281948,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281949,
+      "success": false,
+      "failure": "not solved (max reward 0.08)"
+    },
+    {
+      "seed": 281950,
+      "success": false,
+      "failure": "not solved (max reward 0.94)"
+    },
+    {
+      "seed": 281951,
+      "success": true
+    },
+    {
+      "seed": 281952,
+      "success": false,
+      "failure": "not solved (max reward 0.70)"
+    },
+    {
+      "seed": 281953,
+      "success": true
+    },
+    {
+      "seed": 281954,
+      "success": false,
+      "failure": "not solved (max reward 0.57)"
+    },
+    {
+      "seed": 281955,
+      "success": true
+    },
+    {
+      "seed": 281956,
+      "success": true
+    },
+    {
+      "seed": 281957,
+      "success": true
+    },
+    {
+      "seed": 281958,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281959,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281960,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281961,
+      "success": true
+    },
+    {
+      "seed": 281962,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281963,
+      "success": true
+    },
+    {
+      "seed": 281964,
+      "success": true
+    },
+    {
+      "seed": 281965,
+      "success": true
+    },
+    {
+      "seed": 281966,
+      "success": true
+    },
+    {
+      "seed": 281967,
+      "success": true
+    },
+    {
+      "seed": 281968,
+      "success": true
+    },
+    {
+      "seed": 281969,
+      "success": false,
+      "failure": "not solved (max reward 0.10)"
+    },
+    {
+      "seed": 281970,
+      "success": true
+    },
+    {
+      "seed": 281971,
+      "success": true
+    },
+    {
+      "seed": 281972,
+      "success": true
+    },
+    {
+      "seed": 281973,
+      "success": true
+    },
+    {
+      "seed": 281974,
+      "success": true
+    },
+    {
+      "seed": 281975,
+      "success": false,
+      "failure": "not solved (max reward 0.13)"
+    },
+    {
+      "seed": 281976,
+      "success": false,
+      "failure": "not solved (max reward 0.66)"
+    },
+    {
+      "seed": 281977,
+      "success": true
+    },
+    {
+      "seed": 281978,
+      "success": false,
+      "failure": "not solved (max reward 0.71)"
+    },
+    {
+      "seed": 281979,
+      "success": true
+    },
+    {
+      "seed": 281980,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281981,
+      "success": false,
+      "failure": "not solved (max reward 0.00)"
+    },
+    {
+      "seed": 281982,
+      "success": true
+    },
+    {
+      "seed": 281983,
+      "success": true
+    },
+    {
+      "seed": 281984,
+      "success": false,
+      "failure": "not solved (max reward 0.42)"
+    },
+    {
+      "seed": 281985,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281986,
+      "success": false,
+      "failure": "not solved (max reward 0.98)"
+    },
+    {
+      "seed": 281987,
+      "success": true
+    },
+    {
+      "seed": 281988,
+      "success": false,
+      "failure": "not solved (max reward 0.99)"
+    },
+    {
+      "seed": 281989,
+      "success": true
+    },
+    {
+      "seed": 281990,
+      "success": true
+    },
+    {
+      "seed": 281991,
+      "success": true
+    },
+    {
+      "seed": 281992,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281993,
+      "success": false,
+      "failure": "not solved (max reward 0.37)"
+    },
+    {
+      "seed": 281994,
+      "success": false,
+      "failure": "not solved (max reward 1.00)"
+    },
+    {
+      "seed": 281995,
+      "success": true
+    },
+    {
+      "seed": 281996,
+      "success": false,
+      "failure": "not solved (max reward 0.58)"
+    },
+    {
+      "seed": 281997,
+      "success": true
+    },
+    {
+      "seed": 281998,
+      "success": true
+    },
+    {
+      "seed": 281999,
+      "success": true
+    }
+  ]
+}
